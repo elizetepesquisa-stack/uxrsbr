@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cursos e Palestras — UX Research com Sotaque Brasileiro</title>
+<meta name="description" content="Contrate cursos e palestras sobre UX Research com as autoras de UX Research com Sotaque Brasileiro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">UX</span>
+      <span class="brand-text">
+        <strong>UX Research com Sotaque Brasileiro</strong>
+        <span>Cecília Henriques · Denise Pilar · Elizete Ignácio</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="onde-encontrar.html">Onde encontrar</a>
+      <a href="cursos-palestras.html" class="active">Cursos e palestras</a>
+      <a href="qual-metodo-usar.html" class="nav-cta">Qual método usar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-header container">
+    <div class="section-eyebrow">Cursos e palestras</div>
+    <h1>Leve o conteúdo do livro para o seu time ou evento</h1>
+    <p class="lead">
+      As autoras oferecem cursos, workshops e palestras sobre pesquisa de experiência
+      adaptada à realidade brasileira. Preencha o formulário para entrar em contato.
+    </p>
+  </section>
+
+  <section class="section container">
+    <div class="offer-grid">
+      <div class="offer-card">
+        <span class="badge badge-turquoise">Palestra</span>
+        <h3>Palestras e keynotes</h3>
+        <p>Apresentações sobre UX Research no contexto brasileiro, para eventos e conferências.</p>
+      </div>
+      <div class="offer-card">
+        <span class="badge badge-petrol">Workshop</span>
+        <h3>Workshops in-company</h3>
+        <p>Imersões práticas com o time de produto, design e pesquisa da sua empresa.</p>
+      </div>
+      <div class="offer-card">
+        <span class="badge badge-yellow">Curso</span>
+        <h3>Cursos e mentorias</h3>
+        <p>Formação estruturada para times que estão iniciando ou amadurecendo sua prática de pesquisa.</p>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <div class="form-note">
+        Esta é uma prova de conceito — o formulário abaixo ainda não está conectado
+        a um sistema de envio real.
+      </div>
+
+      <form id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="voce@empresa.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="telefone">Telefone</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(11) 90000-0000">
+        </div>
+
+        <div class="form-group">
+          <label for="motivo">Motivo do contato</label>
+          <select id="motivo" name="motivo" required>
+            <option value="" disabled selected>Selecione uma opção</option>
+            <option value="palestra">Contratar palestra</option>
+            <option value="workshop">Contratar workshop in-company</option>
+            <option value="curso">Contratar curso ou mentoria</option>
+            <option value="outro">Outro assunto</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="mensagem">Mensagem (opcional)</label>
+          <textarea id="mensagem" name="mensagem" placeholder="Conte um pouco mais sobre o seu evento ou time"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-wide">Enviar contato</button>
+
+        <div class="form-success" id="formSuccess">
+          ✓ Recebemos sua mensagem de demonstração. Em um site real, isso seria enviado ao time.
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 UX Research com Sotaque Brasileiro — Cecília Henriques, Denise Pilar e Elizete Ignácio.</span>
+    <a href="index.html">Voltar para a Home</a>
+  </div>
+</footer>
+
+<script src="nav.js"></script>
+<script>
+  // Formulário de demonstração: não envia dados a nenhum servidor.
+  // Apenas simula uma confirmação visual para fins de prova de conceito.
+  (function(){
+    const form = document.getElementById("contactForm");
+    const success = document.getElementById("formSuccess");
+    if (!form) return;
+
+    form.addEventListener("submit", function(e){
+      e.preventDefault();
+      if (!form.checkValidity()){
+        form.reportValidity();
+        return;
+      }
+      success.classList.add("visible");
+      form.reset();
+    });
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qual método usar — UX Research com Sotaque Brasileiro</title>
+<meta name="description" content="Responda 6 perguntas e descubra o método de pesquisa de UX mais indicado para o seu projeto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">UX</span>
+      <span class="brand-text">
+        <strong>UX Research com Sotaque Brasileiro</strong>
+        <span>Cecília Henriques · Denise Pilar · Elizete Ignácio</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="onde-encontrar.html">Onde encontrar</a>
+      <a href="cursos-palestras.html">Cursos e palestras</a>
+      <a href="qual-metodo-usar.html" class="active nav-cta">Qual método usar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-header container">
+    <div class="section-eyebrow">Qual método usar</div>
+    <h1>Descubra o método de pesquisa ideal</h1>
+    <p class="lead">Responda 6 perguntas rápidas e receba uma recomendação com base no conteúdo do livro.</p>
+  </section>
+
+  <div class="quiz-wrap container">
+
+    <div class="progress-shell">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <!-- ===================== TELA DE PERGUNTAS ===================== -->
+    <div class="card" id="quizCard">
+      <div id="questionMount"></div>
+
+      <div class="nav-row">
+        <button class="btn btn-ghost" id="btnBack">← Voltar</button>
+        <button class="btn btn-primary" id="btnNext" disabled>Próxima</button>
+      </div>
+    </div>
+
+    <!-- ===================== TELA DE RESULTADO ===================== -->
+    <div class="card hidden" id="resultCard">
+      <div class="result-panel" id="resultMount"></div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 UX Research com Sotaque Brasileiro — Cecília Henriques, Denise Pilar e Elizete Ignácio.</span>
+    <a href="index.html">Voltar para a Home</a>
+  </div>
+</footer>
+
+<script src="nav.js"></script>
+<script src="quiz.js"></script>
+</body>
+</html>
